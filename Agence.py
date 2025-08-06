@@ -23,3 +23,15 @@ class Agence:
                 if transaction.date.date() == date.date():  
                     transactions.append(transaction)
         return transactions
+    
+    self.date_vente = datetime.strptime(date_vente, "%Y-%m-%d")
+    
+
+    ##j'aimerais creer une classe cartefidelite qui encapsule le nom d'un client et la liste de ses factures. CETTE classe dispose de méthodes pour ajouter une facture, remettre à zéro l'historique des factures,
+    #calculer le niveau de fidelité, retourner la liste des factures entre deux dates données, j'ai une classe fleur et une classe Facture
+
+    ##tester dans facture si une fleur n'est pas dans la liste de la classe fleur du coup mettre des conditions que c'est impossible dans la classe facture fleur non disponible
+
+    #dans ma classe Facture il y a une date de vente et j'aimerais que cette date ne soit pas antérieure à la date de coupe des fleurs il n'y a pas encore de données à inserer
+
+    #le prix d'une facture doit etre égal à la somme des prix des fleurs utilisées à laquelle on ajoute une TVA de 20%
